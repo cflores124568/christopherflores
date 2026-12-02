@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="description" content="Mycrogrid Platform case study: a homeowner app released on Google Play, a customer web portal, and a staff fleet command center over one TypeScript data model, with a live FranklinWH integration on Supabase.">
+    <meta name="description" content="Mycrogrid Platform case study: a homeowner app on the App Store and Google Play, a customer web portal, and a staff fleet command center backed by a live FranklinWH integration on Supabase.">
     <title>Mycrogrid Platform | Christopher Flores</title>
     <link rel="stylesheet" href="../styles.css?v=13">
-    <link rel="stylesheet" href="../case-study.css?v=14">
+    <link rel="stylesheet" href="../case-study.css?v=15">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:wght@400;500;600&amp;family=Orbitron:wght@400..900&amp;display=swap" rel="stylesheet">
@@ -20,14 +20,16 @@
                 <h1 class="case-title">Mycrogrid Platform</h1>
                 <p class="case-lede">A homeowner app and a staff fleet command center that read the same energy data.</p>
                 <div class="case-store">
-                    <a class="case-store-badge" href="https://play.google.com/store/apps/details?id=com.mycrogrid.home" target="_blank" rel="noopener noreferrer"><img src="../images/google-play-badge.png" alt="Get the Mycrogrid app on Google Play" width="646" height="250"></a>
-                    <a class="case-store-demo" href="https://portal.mycrogrid.com" target="_blank" rel="noopener noreferrer">Try the live demo <svg class="link-icon link-icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+                    <a class="case-store-badge" href="https://apps.apple.com/us/app/mycrogrid/id6825029370" target="_blank" rel="noopener noreferrer"><img src="../images/app-store-badge.svg" alt="Download Mycrogrid on the App Store" width="120" height="40"></a>
+                    <a class="case-store-badge case-store-badge-google" href="https://play.google.com/store/apps/details?id=com.mycrogrid.home" target="_blank" rel="noopener noreferrer"><img src="../images/google-play-badge.png" alt="Get the Mycrogrid app on Google Play" width="646" height="250"></a>
+                    <a class="case-store-demo" href="https://portal.mycrogrid.com" target="_blank" rel="noopener noreferrer">Try the web demo <svg class="link-icon link-icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+                    <p class="case-store-hint">Choose “Explore a demo home” on the sign-in screen to try sample data without an account.</p>
                     <p class="case-store-legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
                 </div>
             </div>
             <dl class="case-meta">
                 <div><dt>Role</dt><dd>In-house engineer at Mycrogrid, Inc.: architecture, shared data model, backend, mobile and web apps, and store release</dd></div>
-                <div><dt>Status</dt><dd>Released on Google Play. App Store submission in review. Customer portal live at portal.mycrogrid.com.</dd></div>
+                <div><dt>Status</dt><dd>Available on the App Store and Google Play. Customer portal live at portal.mycrogrid.com.</dd></div>
                 <div><dt>Stack</dt><dd>TypeScript, React, React Native, Expo, EAS, Supabase (PostgreSQL, Edge Functions, row-level security), GitHub Actions, Cloudflare Pages</dd></div>
             </dl>
             <figure class="case-hero-media"><img src="../images/mycrogrid-platform-command-center.jpg" alt="Mycrogrid Command Center overview with open alerts, fleet status, and weather scenarios" width="1440" height="1000"><figcaption>Staff command center. Figures shown are demo fixtures.</figcaption></figure>
@@ -58,7 +60,7 @@
         <section class="case-section" id="shipping">
             <h2>Shipping</h2>
             <div class="case-copy">
-                <p>The customer app is built with EAS and released to production on Google Play; the iOS build is submitted to the App Store. JavaScript fixes ship as over-the-air updates matched to each build's native fingerprint, so installed apps pick them up without a new store release.</p>
+                <p>I use EAS to build and release the customer app on the App Store and Google Play. JavaScript fixes ship as over-the-air updates matched to each build's native fingerprint, so installed apps pick them up without a new store release.</p>
                 <ul>
                     <li><strong>Continuous deployment.</strong> GitHub Actions publish the command center and the customer portal to Cloudflare Pages on every push to main.</li>
                     <li><strong>Staff alerts.</strong> A job checks every gateway's last measurement every 30 minutes and pushes offline alerts to phones of users who are still staff.</li>
@@ -120,7 +122,6 @@
                 <ul>
                     <li>Connect the remaining manufacturers (Tesla, Enphase, Lunar) through the same canonical contract.</li>
                     <li>Turn on push notifications for homeowners.</li>
-                    <li>Release on the App Store once Apple's review completes.</li>
                     <li>Approved remote battery control, scoped as its own phase.</li>
                 </ul>
             </div>

@@ -1438,6 +1438,17 @@ html {
     text-transform: uppercase;
 }
 
+.hero-proof a {
+    color: #ff7ab8;
+    text-underline-offset: 0.18em;
+    white-space: nowrap;
+}
+
+.hero-proof a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
 @keyframes heroReveal {
     from {
         opacity: 0;
